@@ -1,0 +1,5 @@
+aws_region       = "ap-south-1"
+project_name     = "expense-tracker"
+instance_type    = "t3.micro"
+key_name         = "expense-tracker-key"
+allowed_ssh_cidr = "171.61.168.224/32"
